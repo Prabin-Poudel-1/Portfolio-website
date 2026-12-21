@@ -63,7 +63,7 @@ export function ProjectArchive() {
             </div>
           </div>
         </article>
-        <article className="project-card featured" id="project-rescuer-sathi">
+        <article hidden style={{ display: "none" }} className="project-card featured" id="project-rescuer-sathi">
           <div
             className="project-visual app-preview"
             aria-label="Rescuer Sathi application screenshots"

@@ -44,7 +44,8 @@ assert.equal(swipeDirection(-100, 10), 1);
 assert.equal(swipeDirection(100, 10), -1);
 assert.equal(swipeDirection(60, 100), 0);
 assert.equal(swipeDirection(20, 0), 0);
-assert.equal(projects.length, 8);
+assert.equal(projects.length, 7);
+assert(!projects.some(project => project.id === "rescuer-sathi"));
 for (const p of projects) {
   if (p.image) assert(existsSync("dist/" + p.image));
   if (p.url.endsWith(".html")) assert(existsSync("dist/" + p.url));

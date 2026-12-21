@@ -1,4 +1,4 @@
-export const projects = [
+const allProjects = [
   {
     id: "sentinel-ai",
     live: "https://sentinel.poudelprabin.com.np",
@@ -121,3 +121,6 @@ export const projects = [
     repo: "",
   },
 ];
+
+// Hidden projects remain available in the source for future restoration.
+export const projects = allProjects.filter(project => project.id !== "rescuer-sathi");

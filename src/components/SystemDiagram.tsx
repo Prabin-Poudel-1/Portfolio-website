@@ -39,7 +39,7 @@ const nodes = [
     text: "Interest-led travel planning with maps, itinerary previews, and Gemini assistance.",
     url: "#project-chitwan-plus", x: 69, y: 80, narrowX: 64, narrowY: 88,
   },
-];
+].filter(node => node.projectId !== "rescuer-sathi");
 
 export function SystemDiagram({
   paused, onPause, onProjectSelect,
@@ -137,7 +137,7 @@ export function SystemDiagram({
       }}
     >
       <div className="map-label">
-        <span className="atlas-label">SELECT A DOMAIN <span aria-hidden="true">/</span> 06 NODES</span>
+        <span className="atlas-label">SELECT A DOMAIN <span aria-hidden="true">/</span> {String(nodes.length).padStart(2, "0")} NODES</span>
         <button
           className="hero-motion-toggle" type="button" aria-pressed={paused} onClick={onPause}
           aria-label={paused ? "Resume atlas motion" : "Pause atlas motion"}
