@@ -165,8 +165,8 @@ export function Projects({ motionPaused, onMotionToggle }: { motionPaused: boole
                 key={item.image}
                 src={item.image}
                 alt={item.alt}
-                width={item.id === "rescuer-sathi" ? 720 : item.id === "ghostcursor" ? 1672 : 1100}
-                height={item.id === "rescuer-sathi" ? 1612 : item.id === "ghostcursor" ? 941 : 733}
+                width={item.id === "himalaya" ? 1360 : item.id === "rescuer-sathi" ? 720 : item.id === "ghostcursor" ? 1672 : 1100}
+                height={item.id === "himalaya" ? 820 : item.id === "rescuer-sathi" ? 1612 : item.id === "ghostcursor" ? 941 : 733}
                 loading="lazy"
               />
             ) : (
@@ -195,6 +195,7 @@ export function Projects({ motionPaused, onMotionToggle }: { motionPaused: boole
               ))}
             </ul>
             <div className="scene-actions">
+              {item.id !== "himalaya" && (
               <button
                 ref={demoTrigger}
                 className="button primary"
@@ -207,6 +208,7 @@ export function Projects({ motionPaused, onMotionToggle }: { motionPaused: boole
               >
                 {demo ? "Close demonstration" : "Explore interactive demo"}
               </button>
+              )}
               {item.url && (
                 <a
                   className="button primary"

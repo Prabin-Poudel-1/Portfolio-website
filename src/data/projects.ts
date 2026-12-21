@@ -31,6 +31,21 @@ const allProjects = [
     repo: "https://github.com/Prabin-Poudel-1/rescuer-sathi",
   },
   {
+    id: "himalaya",
+    name: "Project Himalaya",
+    category: "3D simulation / game engineering",
+    subtitle: "Explore a Himalayan-inspired driving sandbox.",
+    description:
+      "A browser-based 3D driving sandbox set in a fictional Kali Gandaki-inspired region, with a 240 Hz vehicle simulation, suspension, drivetrain modes, and five camera views.",
+    image: "assets/projects/himalaya.jpg",
+    alt: "Project Himalaya browser scene showing the driving sandbox",
+    label: "Actual project scene · Phase 1",
+    color: "#c2b2ec",
+    stack: ["TypeScript", "Three.js", "WebGPU", "WebGL 2", "Vite"],
+    url: "",
+    repo: "https://github.com/Prabin-Poudel-1/Boring-game",
+  },
+  {
     id: "ghostcursor",
     name: "GhostCursor",
     category: "Real-time collaboration / browser systems",

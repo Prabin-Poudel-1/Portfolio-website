@@ -119,6 +119,25 @@ export function ProjectArchive() {
             </div>
           </div>
         </article>
+        <article className="project-card featured" id="project-himalaya">
+          <div className="project-visual">
+            <img src="assets/projects/himalaya.jpg" width="1360" height="820" loading="lazy"
+              alt="Project Himalaya browser scene showing the driving sandbox" />
+            <span className="art-label">Actual project scene · Phase 1</span>
+          </div>
+          <div className="project-details">
+            <p className="eyebrow">3D simulation / Game engineering</p>
+            <h3>Project Himalaya</h3>
+            <p className="project-subtitle">Explore a Himalayan-inspired driving sandbox.</p>
+            <p>A browser-based 3D driving sandbox with a 240 Hz vehicle simulation, suspension,
+              drivetrain modes, and five camera views in a fictional Kali Gandaki-inspired region.</p>
+            <ul className="tags"><li>TypeScript</li><li>Three.js</li><li>WebGPU</li><li>WebGL 2</li><li>Vite</li></ul>
+            <div className="project-actions">
+              <a className="text-link" href="https://github.com/Prabin-Poudel-1/Boring-game"
+                target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
         <article className="project-card featured ghostcursor-feature" id="project-ghostcursor">
           <div className="project-visual">
             <img
