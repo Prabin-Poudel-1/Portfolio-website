@@ -31,7 +31,7 @@ export function Hero({ motionPaused }: { motionPaused: boolean }) {
           </a>
           <a
             className="button"
-            href="cv.pdf?v=20261222"
+            href="cv.pdf?v=f52e648a"
             download="Prabin-Poudel-CV.pdf"
           >
             Download CV ↓
