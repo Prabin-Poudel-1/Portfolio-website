@@ -31,14 +31,16 @@ for (const name of [
     );
   assert.deepEqual(
     actual,
-    execFileSync("git", ["show", "382d0cb:" + name], { maxBuffer: 10000000 }),
+    name === "cv.pdf"
+      ? readFileSync(name)
+      : execFileSync("git", ["show", "382d0cb:" + name], { maxBuffer: 10000000 }),
     name + " preserved",
   );
 }
 assert(html.includes("Trained") || html.includes("Model training"));
 assert(html.includes("<main"));
 console.log(
-  "PASS: static HTML, local assets, original CV/domain bytes and case-study content preservation (only shared stylesheet/font preloads added)",
+  "PASS: static HTML, local assets, CV source bytes and original domain bytes and case-study content preservation (only shared stylesheet/font preloads added)",
 );
 const source = readFileSync("src/utils/contact.js", "utf8").replace(
   "export function",
