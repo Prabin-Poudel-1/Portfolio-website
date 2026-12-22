@@ -39,7 +39,7 @@ export function About() {
         </p>
         <a
           className="button cv-download"
-          href="cv.pdf?v=20261014-ai"
+          href="cv.pdf?v=20261222"
           download="Prabin-Poudel-CV.pdf"
         >
           Download my CV ↗
